@@ -1,0 +1,8 @@
+# Database credentials — never commit real passwords
+config/db.php
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
